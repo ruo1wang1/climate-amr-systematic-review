@@ -1,4 +1,4 @@
-ISO3,study_count_unweighted,WB_region_FY26,WB_income_HIC_LMIC_FY26
+ISO3,study_count_unweighted,region,income_group
 AND,0,Europe & Central Asia,HIC
 ARE,3,"Middle East, North Africa, Afghanistan & Pakistan",HIC
 AFG,1,"Middle East, North Africa, Afghanistan & Pakistan",LMIC

@@ -15,8 +15,8 @@ foot_lines <- function(foot) if (is.null(foot)) 0 else length(strsplit(foot, "\n
 fig_height <- function(rows, foot = NULL, title = NULL)
   HEAD_IN + nrow(rows) * ROW_IN + AXIS_IN + 0.20 * foot_lines(foot) + 0.15 + (if (is.null(title)) 0 else TITLE_IN)
 
-FONT <- "Times"            # manuscript figures use a Times-style serif font
-EFFECT_LAB <- "RR"         # ratio of resistance proportions, labelled RR and defined in the legend
+FONT <- "Times"
+EFFECT_LAB <- "RR"
 draw_tf <- function(rows, cols, title = NULL, xlim = c(0.95, 1.15), ticks = c(0.95, 1, 1.05, 1.10, 1.15),
                     xlab = paste0(EFFECT_LAB, " per 1\u00b0C increase in ambient temperature"), forest = c(0.50, 0.68),
                     label_x = 0.03, foot = NULL, fs = 9, low_lab = "Reduced resistance", high_lab = "Increased resistance",
@@ -69,9 +69,8 @@ draw_tf <- function(rows, cols, title = NULL, xlim = c(0.95, 1.15), ticks = c(0.
     if (is.na(r$est)) next
     clip <- function(v) pmin(pmax(v, xlim[1]), xlim[2])
     ar <- arrow(length = unit(0.06, "inches"), type = "closed")
-    if (!is.na(r$pi_lo)) {                                 # 95% prediction interval: dashed line (as in the original Figure 2)
+    if (!is.na(r$pi_lo)) {
       grid.lines(lx(clip(c(r$pi_lo, r$pi_hi))), rep(y, 2), gp = gpar(col = r$col, lwd = 1.1, lty = 2))
-      # open arrow heads when the prediction interval runs beyond the axis, so that it is not hidden by the 95% CI line
       arp <- arrow(length = unit(0.05, "inches"), type = "open")
       if (r$pi_lo < xlim[1]) grid.lines(c(lx(xlim[1]) + 0.010, lx(xlim[1])), rep(y, 2), arrow = arp, gp = gpar(col = r$col, lwd = 1.1))
       if (r$pi_hi > xlim[2]) grid.lines(c(lx(xlim[2]) - 0.010, lx(xlim[2])), rep(y, 2), arrow = arp, gp = gpar(col = r$col, lwd = 1.1))
@@ -81,7 +80,7 @@ draw_tf <- function(rows, cols, title = NULL, xlim = c(0.95, 1.15), ticks = c(0.
       grid.polygon(lx(clip(c(r$lo, r$est, r$hi, r$est))), y + c(0, dh, 0, -dh), gp = gpar(fill = r$col, col = r$col))
       if (r$lo < xlim[1]) grid.lines(c(lx(xlim[1]) + 0.012, lx(xlim[1])), rep(y, 2), arrow = ar, gp = gpar(col = r$col, fill = r$col, lwd = 1.6))
       if (r$hi > xlim[2]) grid.lines(c(lx(xlim[2]) - 0.012, lx(xlim[2])), rep(y, 2), arrow = ar, gp = gpar(col = r$col, fill = r$col, lwd = 1.6))
-    } else {                                                # main figure: point marker (diamond = pooled; square = single study) with 95% CI line
+    } else {
       grid.lines(lx(clip(c(r$lo, r$hi))), rep(y, 2), gp = gpar(col = r$col, lwd = 2.4))
       if (r$lo < xlim[1]) grid.lines(c(lx(xlim[1]) + 0.012, lx(xlim[1])), rep(y, 2), arrow = ar, gp = gpar(col = r$col, fill = r$col, lwd = 2.4))
       if (r$hi > xlim[2]) grid.lines(c(lx(xlim[2]) - 0.012, lx(xlim[2])), rep(y, 2), arrow = ar, gp = gpar(col = r$col, fill = r$col, lwd = 2.4))
@@ -133,7 +132,12 @@ draw_main <- function() {
           forest = FOREST, xlab = xlabR, low_lab = lowl, high_lab = highl, foot = footF2, newpage = FALSE); popViewport()
 }
 
-pdf(file.path(dest, "Figure2.pdf"), width = W, height = hA + hB + hC)
+if (capabilities("cairo")) {
+  cairo_pdf(file.path(dest, "Figure2.pdf"), width = W, height = hA + hB + hC)
+} else {
+  pdf(file.path(dest, "Figure2.pdf"), width = W, height = hA + hB + hC)
+}
 draw_main(); dev.off()
-png(file.path(dest, "Figure2.png"), width = W, height = hA + hB + hC, units = "in", res = 300)
+png(file.path(dest, "Figure2.png"), width = W, height = hA + hB + hC, units = "in", res = 300,
+    type = if (capabilities("cairo")) "cairo" else getOption("bitmapType"))
 draw_main(); dev.off()

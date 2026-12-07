@@ -12,10 +12,7 @@ stopifnot(all(dvs$n > 0), all(dvs$n == as.integer(dvs$n)))
 MORANDI <- list(grey = "#B5B5B5", text = "#2C2C2C", text_sub = "#5A5A5A", line = "#CCCCCC")
 COL <- list(H1 = "#5E6E8C", E1 = "#3B8EA5", E2 = "#B08A4E", H2 = "#8F7BB0", surf = "#B5706C", sub = "#4F7FA8", ratio = "#6C8EAA")
 fmt <- function(x, d = 2) ifelse(is.na(x), "", formatC(x, format = "f", digits = d))
-fci <- function(l, u, d = 2) ifelse(is.na(l), "", paste0("[", fmt(l, d), ", ", fmt(u, d), "]"))
 fec <- function(e, l, u, d = 2) ifelse(is.na(e), "", paste0(fmt(e, d), " [", fmt(l, d), ", ", fmt(u, d), "]"))
-fi2 <- function(x) ifelse(is.na(x), "–", paste0(formatC(x, format = "f", digits = 2), "%"))
-pfmt <- function(p) if (p < 0.001) "< 0.001" else paste("=", formatC(p, format = "f", digits = 3))
 FONT <- "Times"
 
 ROW_IN <- 0.30; HEAD_IN <- 0.62; AXIS_IN <- 0.70; TITLE_IN <- 0.35
@@ -23,8 +20,7 @@ foot_lines <- function(foot) if (is.null(foot)) 0 else length(strsplit(foot, "\n
 fig_height <- function(rows, foot = NULL, title = NULL)
   HEAD_IN + nrow(rows) * ROW_IN + AXIS_IN + 0.20 * foot_lines(foot) + 0.15 + (if (is.null(title)) 0 else TITLE_IN)
 
-FONT <- "Times"            # manuscript figures use a Times-style serif font
-EFFECT_LAB <- "RR"         # ratio of resistance proportions, labelled RR and defined in the legend
+EFFECT_LAB <- "RR"
 draw_tf <- function(rows, cols, title = NULL, xlim = c(0.95, 1.15), ticks = c(0.95, 1, 1.05, 1.10, 1.15),
                     xlab = paste0(EFFECT_LAB, " per 1\u00b0C increase in ambient temperature"), forest = c(0.50, 0.68),
                     label_x = 0.03, foot = NULL, fs = 9, low_lab = "Reduced resistance", high_lab = "Increased resistance",
@@ -77,14 +73,14 @@ draw_tf <- function(rows, cols, title = NULL, xlim = c(0.95, 1.15), ticks = c(0.
     if (is.na(r$est)) next
     clip <- function(v) pmin(pmax(v, xlim[1]), xlim[2])
     ar <- arrow(length = unit(0.06, "inches"), type = "closed")
-    if (!is.na(r$pi_lo))                                   # 95% prediction interval: dashed line (as in the original Figure 2)
+    if (!is.na(r$pi_lo))
       grid.lines(lx(clip(c(r$pi_lo, r$pi_hi))), rep(y, 2), gp = gpar(col = r$col, lwd = 1.1, lty = 2))
     if (r$type == "pooled") {
       dh <- rh * 0.24
       grid.polygon(lx(clip(c(r$lo, r$est, r$hi, r$est))), y + c(0, dh, 0, -dh), gp = gpar(fill = r$col, col = r$col))
       if (r$lo < xlim[1]) grid.lines(c(lx(xlim[1]) + 0.012, lx(xlim[1])), rep(y, 2), arrow = ar, gp = gpar(col = r$col, fill = r$col, lwd = 1.6))
       if (r$hi > xlim[2]) grid.lines(c(lx(xlim[2]) - 0.012, lx(xlim[2])), rep(y, 2), arrow = ar, gp = gpar(col = r$col, fill = r$col, lwd = 1.6))
-    } else {                                                # main figure: point marker (diamond = pooled; square = single study) with 95% CI line
+    } else {
       grid.lines(lx(clip(c(r$lo, r$hi))), rep(y, 2), gp = gpar(col = r$col, lwd = 2.4))
       if (r$lo < xlim[1]) grid.lines(c(lx(xlim[1]) + 0.012, lx(xlim[1])), rep(y, 2), arrow = ar, gp = gpar(col = r$col, fill = r$col, lwd = 2.4))
       if (r$hi > xlim[2]) grid.lines(c(lx(xlim[2]) - 0.012, lx(xlim[2])), rep(y, 2), arrow = ar, gp = gpar(col = r$col, fill = r$col, lwd = 2.4))
@@ -120,23 +116,14 @@ colsF <- function(first, ci) setNames(c(0, 0.300, 0.370, 0.445, 0.795, 0.890, 0.
 FOREST <- c(0.50, 0.71)
 XLAB_R <- "Correlation coefficient (r)"
 DIRC <- list(up = "#B5706C", down = "#4F7FA8", mix = "#8C8C8C")
-mark <- function(x, y, dir, sub, rel, size = 0.105) {
-  pch <- if (dir == "▲") 24 else if (dir == "▼") 25 else if (sub == "Null") 21 else if (sub == "Nonlinear") 22 else 23
-  cl  <- if (dir == "▲") DIRC$up else if (dir == "▼") DIRC$down else DIRC$mix
-  sz  <- if (pch %in% c(21, 22)) size * 0.85 else size
-  grid.points(x, y, pch = pch, size = unit(sz, "inches"), gp = gpar(col = cl, fill = if (rel == "Standard") cl else "white", lwd = 1.2))
-}
-
 fpct <- function(p, l, u, m = 3) ifelse(is.na(p) | m < 3, "–", paste0(round(100 * p), "% [", round(100 * l), ", ", round(100 * u), "]"))
 fP   <- function(p) ifelse(is.na(p), "–", ifelse(p < 0.001, "<0.001", formatC(p, format = "f", digits = 3)))
 
-swA <- sw
 GROUPS <- list(list("Environmental samples (ARG abundance or resistant bacteria)", c("E1a", "E1b", "E3-water", "E3-sediment", "E2")),
                list("Clinical isolates (resistant proportion or resistance index)", c("C1", "C2", "C4a", "C3-surface", "C3-subsurface", "C4b-wet", "C4b-drought")))
 nA <- sum(sapply(GROUPS, function(g) 1 + length(g[[2]])))
 LEG_IN <- 0.95
 hSW <- function(n, foot = NULL) TITLE_IN + HEAD_IN + 0.10 + n * ROW_IN + LEG_IN + 0.20 * foot_lines(foot) + 0.15
-LIGHT <- list(up = "#E3C6C3", down = "#C5D3E0", mix = "#DADADA")
 SHADE <- list(up = c(Low = "#9C5A56", Moderate = "#C99B97", High = "#EED9D7"),
               down = c(Low = "#3E6D95", Moderate = "#8EABC7", High = "#D7E2EC"),
               mix = c(Low = "#707070", Moderate = "#ABABAB", High = "#E2E2E2"))
@@ -213,8 +200,6 @@ draw_swim <- function(title = "A", fs = 9, groups = GROUPS, foot = NULL) {
   if (!is.null(foot)) grid.text(foot, 0.02, inch(0.10), just = c("left", "bottom"), gp = gpar(fontsize = fs - 1.5, col = MORANDI$text_sub, lineheight = 1.1))
   popViewport()
 }
-ch0 <- function(x) ifelse(is.na(x), "", x)
-
 RG <- list(list("Overall", list(c("Average resistance", "All pathogens (average resistance)"))),
            list("Carbapenem resistance", list(c("CRAB", "A. baumannii"), c("CREC", "E. coli"), c("CRKP", "K. pneumoniae"), c("CRPA", "P. aeruginosa"))),
            list("Third-generation cephalosporin resistance", list(c("3GCREC", "E. coli"), c("3GCRKP", "K. pneumoniae"))))
@@ -280,7 +265,7 @@ draw_runoff <- function(title = "C", fs = 9, foot = NULL) {
 }
 hC <- function(foot = NULL) TITLE_IN + HEAD_IN + (nHdrC * HDR_F + nPheC * PHE_F) * ROW_IN + 0.08 + 0.52 + 0.20 * foot_lines(foot) + 0.10
 W <- 12.5
-ROW_IN_SUPP <- ROW_IN; ROW_IN <- 0.27        # slightly tighter rows for the main figure only
+ROW_IN <- 0.27
 hA <- hSW(nA); hBp <- fig_height(pB, title = "B"); hCm <- hC()
 draw_main <- function() {
   grid.newpage()
@@ -293,7 +278,8 @@ draw_main <- function() {
 save_dev <- function(name, w, h, fun) {
   if (capabilities("cairo")) cairo_pdf(file.path(FIG_DIR, paste0(name, ".pdf")), width = w, height = h) else pdf(file.path(FIG_DIR, paste0(name, ".pdf")), width = w, height = h)
   fun(); dev.off()
-  png(file.path(FIG_DIR, paste0(name, ".png")), width = w, height = h, units = "in", res = 600); fun(); dev.off()
+  png(file.path(FIG_DIR, paste0(name, ".png")), width = w, height = h, units = "in", res = 600,
+      type = if (capabilities("cairo")) "cairo" else getOption("bitmapType")); fun(); dev.off()
 }
 
 save_dev("Figure3", W, hA + hBp + hCm, draw_main)

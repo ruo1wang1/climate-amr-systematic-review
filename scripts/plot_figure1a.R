@@ -20,8 +20,8 @@ world <- ne_countries(scale = 110, returnclass = "sf") |>
   mutate(ISO3 = as.character(iso_a3)) |>
   left_join(counts, by = "ISO3") |>
   mutate(group = if_else(
-    WB_income_HIC_LMIC_FY26 %in% c("HIC", "LMIC"),
-    paste0(WB_region_FY26, " (", WB_income_HIC_LMIC_FY26, ")"), NA_character_
+    income_group %in% c("HIC", "LMIC"),
+    paste0(region, " (", income_group, ")"), NA_character_
   ))
 
 palette <- c(
