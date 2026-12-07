@@ -1,0 +1,13 @@
+"Stratum","Exposure","Timescale","Datasets","Studies","Up","Down","Prop_up","Prop_up_L","Prop_up_U","Sign_test_P","In_meta"
+"E1a","Rain events or wet weather","Event",9,9,8,0,1,0.67559243511612,1,0.0078125,FALSE
+"E1b","Precipitation amount","Days to months",7,7,4,0,1,0.510109163545403,1,,TRUE
+"E3-water","Wet season or high flow, water","Season or flow",23,23,9,7,0.5625,0.331785563988119,0.769013475945076,0.803619384765625,FALSE
+"E3-sediment","Wet season or high flow, sediment","Season or flow",7,7,2,2,0.5,0.15003898915215,0.84996101084785,,FALSE
+"E2","Water temperature","Days to months",11,12,4,4,0.5,0.215216062213878,0.784783937786122,1,TRUE
+"C1","Annual or seasonal precipitation","Interannual",5,7,2,2,0.5,0.15003898915215,0.84996101084785,,FALSE
+"C2","Relative humidity","Interannual",2,3,0,1,0,0,0.793450685622763,,FALSE
+"C4a","Wet season","Season",2,2,2,0,1,0.342380227506653,1,,FALSE
+"C3-surface","Surface runoff","Interannual",1,1,1,0,1,0.206549314377237,1,,FALSE
+"C3-subsurface","Sub-surface runoff","Interannual",1,1,0,1,0,0,0.793450685622763,,FALSE
+"C4b-wet","Extreme wet events","Extreme events",1,1,0,0,,,,,FALSE
+"C4b-drought","Drought (direction reversed)","Extreme events",1,1,0,1,0,0,0.793450685622763,,FALSE

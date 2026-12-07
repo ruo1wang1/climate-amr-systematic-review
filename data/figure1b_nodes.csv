@@ -1,0 +1,20 @@
+name,display,color,studies
+Cross-sectional / surveillance,Cross-sectional study,#91CC75,123
+Time-series / longitudinal,Time-series study,#5470C6,52
+Ecological study,Ecological study,#FAC858,32
+Modeling / mixed,Modeling study,#73C0DE,16
+Laboratory experiment,Laboratory experiment,#EE6666,33
+Cohort / patient-level,Cohort study,#9A60B4,10
+Temperature,Ambient temperature,#F28E2B,180
+Precipitation,Precipitation,#4CAF50,109
+Humidity,Relative humidity,#00BCD4,32
+Extreme Events,Extreme weather events,#EE6666,21
+Interaction/Composite,Interaction/Composite exposure,#E53935,10
+Seasonality,Seasonality,#5B8DBE,179
+SS_Clinical,Clinical isolates,#E57373,67
+SS_NaturalWater,Environmental water,#1E88E5,94
+SS_Wastewater,Wastewater,#5C6BC0,31
+SS_SoilFarm,Soil/agricultural sources,#8D6E63,25
+SS_LabBased,Laboratory isolates,#F2C94C,13
+SS_AnimalFeces,Animal sources,#AB47BC,29
+SS_AirAerosol,Air/aerosol,#90CAF9,14

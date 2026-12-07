@@ -1,0 +1,29 @@
+"Runoff","Phenotype","Reg","est","lo","hi","sig"
+"Surface","Average resistance","Global",1.22,1.05,1.4,TRUE
+"Surface","3GCREC","Global",1,0.93,1.08,FALSE
+"Surface","3GCRKP","Global",0.96,0.88,1.03,FALSE
+"Surface","CREC","Global",1.36,1.14,1.62,TRUE
+"Surface","CRKP","Global",1.41,1.07,1.86,TRUE
+"Surface","CRAB","Global",1.07,0.91,1.25,FALSE
+"Surface","CRPA","Global",1.18,1.03,1.36,TRUE
+"Sub-surface","Average resistance","Global",0.84,0.76,0.93,TRUE
+"Sub-surface","3GCREC","Global",0.96,0.91,1.01,FALSE
+"Sub-surface","3GCRKP","Global",1.03,0.97,1.09,FALSE
+"Sub-surface","CREC","Global",0.88,0.77,1.01,FALSE
+"Sub-surface","CRKP","Global",0.74,0.62,0.88,TRUE
+"Sub-surface","CRAB","Global",0.95,0.87,1.04,FALSE
+"Sub-surface","CRPA","Global",0.9,0.84,0.97,TRUE
+"Surface","Average resistance","Europe",1.44,0.95,2.17,FALSE
+"Surface","CRAB","Europe",1.59,0.99,2.53,FALSE
+"Surface","3GCREC","Europe",1.16,0.97,1.39,FALSE
+"Surface","CREC","Europe",1.64,0.96,2.77,FALSE
+"Surface","3GCRKP","Europe",0.96,0.79,1.16,FALSE
+"Surface","CRKP","Europe",1.99,1.11,3.53,TRUE
+"Surface","CRPA","Europe",1.04,0.88,1.22,FALSE
+"Sub-surface","Average resistance","Europe",0.8,0.7,0.91,TRUE
+"Sub-surface","CRAB","Europe",1.22,1.03,1.45,TRUE
+"Sub-surface","3GCREC","Europe",0.94,0.88,1,FALSE
+"Sub-surface","CREC","Europe",0.81,0.66,0.99,TRUE
+"Sub-surface","3GCRKP","Europe",0.97,0.9,1.05,FALSE
+"Sub-surface","CRKP","Europe",0.78,0.63,0.96,TRUE
+"Sub-surface","CRPA","Europe",0.95,0.89,1.01,FALSE

@@ -1,0 +1,69 @@
+source,target,studies
+Cross-sectional / surveillance,Temperature,70
+Cross-sectional / surveillance,Precipitation,51
+Cross-sectional / surveillance,Humidity,12
+Cross-sectional / surveillance,Extreme Events,10
+Cross-sectional / surveillance,Interaction/Composite,4
+Cross-sectional / surveillance,Seasonality,99
+Time-series / longitudinal,Temperature,39
+Time-series / longitudinal,Precipitation,25
+Time-series / longitudinal,Humidity,4
+Time-series / longitudinal,Extreme Events,5
+Time-series / longitudinal,Interaction/Composite,2
+Time-series / longitudinal,Seasonality,45
+Ecological study,Temperature,29
+Ecological study,Precipitation,15
+Ecological study,Humidity,10
+Ecological study,Extreme Events,1
+Ecological study,Interaction/Composite,2
+Ecological study,Seasonality,17
+Modeling / mixed,Temperature,15
+Modeling / mixed,Precipitation,9
+Modeling / mixed,Humidity,5
+Modeling / mixed,Extreme Events,1
+Modeling / mixed,Interaction/Composite,1
+Modeling / mixed,Seasonality,7
+Laboratory experiment,Temperature,27
+Laboratory experiment,Precipitation,10
+Laboratory experiment,Extreme Events,5
+Laboratory experiment,Interaction/Composite,1
+Laboratory experiment,Seasonality,6
+Cohort / patient-level,Temperature,4
+Cohort / patient-level,Precipitation,2
+Cohort / patient-level,Humidity,1
+Cohort / patient-level,Seasonality,10
+Temperature,SS_Clinical,48
+Temperature,SS_NaturalWater,63
+Temperature,SS_Wastewater,20
+Temperature,SS_SoilFarm,19
+Temperature,SS_LabBased,13
+Temperature,SS_AnimalFeces,16
+Temperature,SS_AirAerosol,10
+Precipitation,SS_Clinical,26
+Precipitation,SS_NaturalWater,52
+Precipitation,SS_Wastewater,8
+Precipitation,SS_SoilFarm,13
+Precipitation,SS_AnimalFeces,12
+Precipitation,SS_AirAerosol,3
+Humidity,SS_Clinical,17
+Humidity,SS_NaturalWater,4
+Humidity,SS_Wastewater,1
+Humidity,SS_SoilFarm,2
+Humidity,SS_AnimalFeces,3
+Humidity,SS_AirAerosol,8
+Extreme Events,SS_Clinical,3
+Extreme Events,SS_NaturalWater,13
+Extreme Events,SS_Wastewater,3
+Extreme Events,SS_SoilFarm,4
+Interaction/Composite,SS_Clinical,4
+Interaction/Composite,SS_Wastewater,2
+Interaction/Composite,SS_SoilFarm,1
+Interaction/Composite,SS_AnimalFeces,2
+Interaction/Composite,SS_AirAerosol,1
+Seasonality,SS_Clinical,47
+Seasonality,SS_NaturalWater,73
+Seasonality,SS_Wastewater,24
+Seasonality,SS_SoilFarm,7
+Seasonality,SS_LabBased,3
+Seasonality,SS_AnimalFeces,23
+Seasonality,SS_AirAerosol,13

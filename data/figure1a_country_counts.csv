@@ -1,0 +1,247 @@
+ISO3,study_count_unweighted,WB_region_FY26,WB_income_HIC_LMIC_FY26
+AND,0,Europe & Central Asia,HIC
+ARE,3,"Middle East, North Africa, Afghanistan & Pakistan",HIC
+AFG,1,"Middle East, North Africa, Afghanistan & Pakistan",LMIC
+ATG,0,Latin America & Caribbean,HIC
+AIA,0,Not classified by World Bank,Not classified by World Bank
+ALB,0,Europe & Central Asia,LMIC
+ARM,0,Europe & Central Asia,LMIC
+AGO,0,Sub-Saharan Africa,LMIC
+ATA,0,Not classified by World Bank,Not classified by World Bank
+ARG,4,Latin America & Caribbean,LMIC
+ASM,0,East Asia & Pacific,HIC
+AUT,9,Europe & Central Asia,HIC
+AUS,10,East Asia & Pacific,HIC
+ABW,0,Latin America & Caribbean,HIC
+AZE,0,Europe & Central Asia,LMIC
+BIH,3,Europe & Central Asia,LMIC
+BRB,0,Latin America & Caribbean,HIC
+BGD,5,South Asia,LMIC
+BEL,10,Europe & Central Asia,HIC
+BFA,2,Sub-Saharan Africa,LMIC
+BGR,8,Europe & Central Asia,HIC
+BHR,2,"Middle East, North Africa, Afghanistan & Pakistan",HIC
+BDI,1,Sub-Saharan Africa,LMIC
+BEN,0,Sub-Saharan Africa,LMIC
+BLM,0,Not classified by World Bank,Not classified by World Bank
+BMU,0,North America,HIC
+BRN,2,East Asia & Pacific,HIC
+BOL,0,Latin America & Caribbean,LMIC
+BES,0,Not classified by World Bank,Not classified by World Bank
+BRA,6,Latin America & Caribbean,LMIC
+BHS,0,Latin America & Caribbean,HIC
+BTN,2,South Asia,LMIC
+BVT,0,Not classified by World Bank,Not classified by World Bank
+BWA,2,Sub-Saharan Africa,LMIC
+BLR,2,Europe & Central Asia,LMIC
+BLZ,0,Latin America & Caribbean,LMIC
+CAN,11,North America,HIC
+CCK,0,Not classified by World Bank,Not classified by World Bank
+COD,1,Sub-Saharan Africa,LMIC
+CAF,1,Sub-Saharan Africa,LMIC
+COG,0,Sub-Saharan Africa,LMIC
+CHE,7,Europe & Central Asia,HIC
+CIV,0,Sub-Saharan Africa,LMIC
+COK,0,Not classified by World Bank,Not classified by World Bank
+CHL,6,Latin America & Caribbean,HIC
+CMR,0,Sub-Saharan Africa,LMIC
+CHN,112,East Asia & Pacific,LMIC
+COL,4,Latin America & Caribbean,LMIC
+CRI,2,Latin America & Caribbean,HIC
+CUB,1,Latin America & Caribbean,LMIC
+CPV,0,Sub-Saharan Africa,LMIC
+CUW,0,Latin America & Caribbean,HIC
+CXR,0,Not classified by World Bank,Not classified by World Bank
+CYP,6,Europe & Central Asia,HIC
+CZE,9,Europe & Central Asia,HIC
+DEU,18,Europe & Central Asia,HIC
+DJI,0,"Middle East, North Africa, Afghanistan & Pakistan",LMIC
+DNK,11,Europe & Central Asia,HIC
+DMA,0,Latin America & Caribbean,LMIC
+DOM,1,Latin America & Caribbean,LMIC
+DZA,1,"Middle East, North Africa, Afghanistan & Pakistan",LMIC
+ECU,2,Latin America & Caribbean,LMIC
+EST,8,Europe & Central Asia,HIC
+EGY,6,"Middle East, North Africa, Afghanistan & Pakistan",LMIC
+ERI,0,Sub-Saharan Africa,LMIC
+ESP,17,Europe & Central Asia,HIC
+ETH,2,Sub-Saharan Africa,LMIC
+FIN,8,Europe & Central Asia,HIC
+FJI,1,East Asia & Pacific,LMIC
+FLK,0,Not classified by World Bank,Not classified by World Bank
+FSM,0,East Asia & Pacific,LMIC
+FRO,0,Europe & Central Asia,HIC
+FRA,12,Europe & Central Asia,HIC
+GAB,0,Sub-Saharan Africa,LMIC
+GBR,14,Europe & Central Asia,HIC
+GRD,0,Latin America & Caribbean,LMIC
+GEO,1,Europe & Central Asia,LMIC
+GUF,0,Not classified by World Bank,Not classified by World Bank
+GGY,0,Not classified by World Bank,Not classified by World Bank
+GHA,2,Sub-Saharan Africa,LMIC
+GIB,0,Europe & Central Asia,HIC
+GRL,0,Europe & Central Asia,HIC
+GMB,0,Sub-Saharan Africa,LMIC
+GIN,0,Sub-Saharan Africa,LMIC
+GLP,0,Not classified by World Bank,Not classified by World Bank
+GNQ,0,Sub-Saharan Africa,LMIC
+GRC,12,Europe & Central Asia,HIC
+SGS,0,Not classified by World Bank,Not classified by World Bank
+GTM,2,Latin America & Caribbean,LMIC
+GUM,0,East Asia & Pacific,HIC
+GNB,0,Sub-Saharan Africa,LMIC
+GUY,0,Latin America & Caribbean,HIC
+HMD,0,Not classified by World Bank,Not classified by World Bank
+HND,2,Latin America & Caribbean,LMIC
+HRV,8,Europe & Central Asia,HIC
+HTI,0,Latin America & Caribbean,LMIC
+HUN,9,Europe & Central Asia,HIC
+IDN,4,East Asia & Pacific,LMIC
+IRL,8,Europe & Central Asia,HIC
+ISR,5,"Middle East, North Africa, Afghanistan & Pakistan",HIC
+IMN,0,Europe & Central Asia,HIC
+IND,19,South Asia,LMIC
+IOT,0,Not classified by World Bank,Not classified by World Bank
+IRQ,3,"Middle East, North Africa, Afghanistan & Pakistan",LMIC
+IRN,3,"Middle East, North Africa, Afghanistan & Pakistan",LMIC
+ISL,8,Europe & Central Asia,HIC
+ITA,14,Europe & Central Asia,HIC
+JEY,0,Not classified by World Bank,Not classified by World Bank
+JAM,1,Latin America & Caribbean,LMIC
+JOR,4,"Middle East, North Africa, Afghanistan & Pakistan",LMIC
+JPN,5,East Asia & Pacific,HIC
+KEN,2,Sub-Saharan Africa,LMIC
+KGZ,0,Europe & Central Asia,LMIC
+KHM,2,East Asia & Pacific,LMIC
+KIR,0,East Asia & Pacific,LMIC
+COM,0,Sub-Saharan Africa,LMIC
+KNA,0,Latin America & Caribbean,HIC
+PRK,0,East Asia & Pacific,LMIC
+KOR,9,East Asia & Pacific,HIC
+KWT,4,"Middle East, North Africa, Afghanistan & Pakistan",HIC
+CYM,0,Latin America & Caribbean,HIC
+KAZ,2,Europe & Central Asia,LMIC
+LAO,2,East Asia & Pacific,LMIC
+LBN,4,"Middle East, North Africa, Afghanistan & Pakistan",LMIC
+LCA,0,Latin America & Caribbean,LMIC
+LIE,0,Europe & Central Asia,HIC
+LKA,3,South Asia,LMIC
+LBR,1,Sub-Saharan Africa,LMIC
+LSO,1,Sub-Saharan Africa,LMIC
+LTU,7,Europe & Central Asia,HIC
+LUX,7,Europe & Central Asia,HIC
+LVA,8,Europe & Central Asia,HIC
+LBY,1,"Middle East, North Africa, Afghanistan & Pakistan",LMIC
+MAR,2,"Middle East, North Africa, Afghanistan & Pakistan",LMIC
+MCO,0,Europe & Central Asia,HIC
+MDA,2,Europe & Central Asia,LMIC
+MNE,1,Europe & Central Asia,LMIC
+MAF,0,Latin America & Caribbean,HIC
+MDG,1,Sub-Saharan Africa,LMIC
+MHL,0,East Asia & Pacific,LMIC
+MKD,2,Europe & Central Asia,LMIC
+MLI,1,Sub-Saharan Africa,LMIC
+MMR,2,East Asia & Pacific,LMIC
+MNG,1,East Asia & Pacific,LMIC
+MNP,0,East Asia & Pacific,HIC
+MTQ,0,Not classified by World Bank,Not classified by World Bank
+MRT,0,Sub-Saharan Africa,LMIC
+MSR,0,Not classified by World Bank,Not classified by World Bank
+MLT,5,"Middle East, North Africa, Afghanistan & Pakistan",HIC
+MUS,1,Sub-Saharan Africa,LMIC
+MDV,0,South Asia,LMIC
+MWI,2,Sub-Saharan Africa,LMIC
+MEX,6,Latin America & Caribbean,LMIC
+MYS,4,East Asia & Pacific,LMIC
+MOZ,0,Sub-Saharan Africa,LMIC
+NCL,0,East Asia & Pacific,HIC
+NER,0,Sub-Saharan Africa,LMIC
+NFK,0,Not classified by World Bank,Not classified by World Bank
+NGA,6,Sub-Saharan Africa,LMIC
+NIC,2,Latin America & Caribbean,LMIC
+NLD,14,Europe & Central Asia,HIC
+NOR,8,Europe & Central Asia,HIC
+NPL,3,South Asia,LMIC
+NRU,0,East Asia & Pacific,HIC
+NIU,0,Not classified by World Bank,Not classified by World Bank
+NZL,3,East Asia & Pacific,HIC
+OMN,1,"Middle East, North Africa, Afghanistan & Pakistan",HIC
+PAN,2,Latin America & Caribbean,HIC
+PER,2,Latin America & Caribbean,LMIC
+PYF,0,East Asia & Pacific,HIC
+PNG,1,East Asia & Pacific,LMIC
+PHL,6,East Asia & Pacific,LMIC
+PAK,7,"Middle East, North Africa, Afghanistan & Pakistan",LMIC
+POL,14,Europe & Central Asia,HIC
+SPM,0,Not classified by World Bank,Not classified by World Bank
+PCN,0,Not classified by World Bank,Not classified by World Bank
+PRI,0,Latin America & Caribbean,HIC
+PSE,2,"Middle East, North Africa, Afghanistan & Pakistan",LMIC
+PRT,11,Europe & Central Asia,HIC
+PLW,0,East Asia & Pacific,HIC
+PRY,1,Latin America & Caribbean,LMIC
+QAT,3,"Middle East, North Africa, Afghanistan & Pakistan",HIC
+REU,0,Not classified by World Bank,Not classified by World Bank
+ROU,7,Europe & Central Asia,HIC
+SRB,3,Europe & Central Asia,LMIC
+RUS,8,Europe & Central Asia,HIC
+RWA,1,Sub-Saharan Africa,LMIC
+SAU,5,"Middle East, North Africa, Afghanistan & Pakistan",HIC
+SLB,0,East Asia & Pacific,LMIC
+SYC,0,Sub-Saharan Africa,HIC
+SDN,3,Sub-Saharan Africa,LMIC
+SWE,11,Europe & Central Asia,HIC
+SGP,4,East Asia & Pacific,HIC
+SHN,0,Not classified by World Bank,Not classified by World Bank
+SVN,7,Europe & Central Asia,HIC
+SJM,0,Not classified by World Bank,Not classified by World Bank
+SVK,8,Europe & Central Asia,HIC
+SLE,0,Sub-Saharan Africa,LMIC
+SMR,0,Europe & Central Asia,HIC
+SEN,1,Sub-Saharan Africa,LMIC
+SOM,0,Sub-Saharan Africa,LMIC
+SUR,0,Latin America & Caribbean,LMIC
+SSD,0,Sub-Saharan Africa,LMIC
+STP,0,Sub-Saharan Africa,LMIC
+SLV,1,Latin America & Caribbean,LMIC
+SXM,0,Latin America & Caribbean,HIC
+SYR,1,"Middle East, North Africa, Afghanistan & Pakistan",LMIC
+SWZ,0,Sub-Saharan Africa,LMIC
+TCA,0,Latin America & Caribbean,HIC
+TCD,0,Sub-Saharan Africa,LMIC
+ATF,0,Not classified by World Bank,Not classified by World Bank
+TGO,0,Sub-Saharan Africa,LMIC
+THA,7,East Asia & Pacific,LMIC
+TJK,0,Europe & Central Asia,LMIC
+TKL,0,Not classified by World Bank,Not classified by World Bank
+TLS,0,East Asia & Pacific,LMIC
+TKM,0,Europe & Central Asia,LMIC
+TUN,3,"Middle East, North Africa, Afghanistan & Pakistan",LMIC
+TON,0,East Asia & Pacific,LMIC
+TUR,6,Europe & Central Asia,LMIC
+TTO,1,Latin America & Caribbean,HIC
+TUV,0,East Asia & Pacific,LMIC
+TZA,1,Sub-Saharan Africa,LMIC
+UKR,2,Europe & Central Asia,LMIC
+UGA,1,Sub-Saharan Africa,LMIC
+UMI,0,Not classified by World Bank,Not classified by World Bank
+USA,39,North America,HIC
+URY,1,Latin America & Caribbean,HIC
+UZB,0,Europe & Central Asia,LMIC
+VAT,0,Not classified by World Bank,Not classified by World Bank
+VCT,0,Latin America & Caribbean,LMIC
+VEN,5,Latin America & Caribbean,Not classified by World Bank
+VGB,0,Latin America & Caribbean,HIC
+VIR,0,Latin America & Caribbean,HIC
+VNM,4,East Asia & Pacific,LMIC
+VUT,0,East Asia & Pacific,LMIC
+WLF,0,Not classified by World Bank,Not classified by World Bank
+WSM,0,East Asia & Pacific,LMIC
+YEM,0,"Middle East, North Africa, Afghanistan & Pakistan",LMIC
+MYT,0,Not classified by World Bank,Not classified by World Bank
+ZAF,7,Sub-Saharan Africa,LMIC
+ZMB,2,Sub-Saharan Africa,LMIC
+ZWE,2,Sub-Saharan Africa,LMIC
+TWN,3,East Asia & Pacific,HIC
+HKG,2,East Asia & Pacific,HIC
+XKX,2,Europe & Central Asia,LMIC
