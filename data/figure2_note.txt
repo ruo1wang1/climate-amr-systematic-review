@@ -1,9 +1,0 @@
-Diamonds: pooled estimates; squares: single-study estimates; solid lines: 95% CI; dashed lines: 95% prediction interval (≥3 studies). Pooled estimates: two-stage random-effects meta-analysis
-(REML; modified Hartung-Knapp 95% CI). (A, C) RR = ratio of resistance proportions per 1°C increase in ambient temperature (prevalence ratio). Summer and winter estimates come from the same four studies.
-‡ One estimate per study for the seven studies reporting any ambient temperature metric (the six studies of the primary analysis plus Kaba et al. 2020 [18], warm-season temperature).
-(B) β = percentage-point change in resistance per 1°C. Exposure definitions and models differ, so only minimum temperature (three studies) was pooled (exploratory); mean temperature (one study) is shown without pooling.
-§ Conditional effect from a model with a temperature × year interaction. ‖ Global spatial error model (the authors' primary model reported local coefficients only). Estimates in which temperature was only an adjustment covariate were not used.
-(C) Pathogen subgroups use the studies of the primary analysis. P for subgroup difference: multilevel model for pathogens (subgroups share studies) and Q-between for income level and region;
-both exploratory. Income level (World Bank FY2026), region and surveillance system coincide. LMICs: four studies, all from China (CHINET, CARSS).
-HICs: Kaba et al. 2020 [18] (warm-season temperature, between-country) and the EARS-Net subset of Li et al. 2025 [51] (author-presented lags; lag 0 not reported); both draw on EARS-Net.
-Multinational studies of mixed income were not assigned (appendix Figure S8). † Two studies (1 df). Numbers in brackets are reference numbers (appendix Table S6).

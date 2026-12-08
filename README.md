@@ -1,10 +1,3 @@
-# Climate and antimicrobial resistance: systematic review
+# Climatic factors and antimicrobial resistance
 
-This repository accompanies a systematic review of climatic factors and antimicrobial resistance. It includes data and code for the geographical overview, evidence composition, temperature associations, and hydrological evidence synthesis.
-
-| Figure | Content | Script | Data |
-| --- | --- | --- | --- |
-| 1A | Geographic distribution of included studies | `scripts/plot_figure1a.R` | `data/figure1a_country_counts.csv` |
-| 1B | Study design, climate factors and sample sources | `scripts/plot_figure1b.py` | `data/figure1b_nodes.csv`, `data/figure1b_links.csv` |
-| 2 | Ambient temperature and clinical resistance | `scripts/plot_figure2.R` | `data/figure2_*.csv`, `data/figure2_note.txt` |
-| 3 | Hydrological evidence synthesis | `scripts/plot_figure3.R` | `data/figure3_*.csv` |
+Selected materials accompanying a systematic review of climatic factors and antimicrobial resistance. The contents cover the geographic distribution of included studies, evidence composition, and findings on temperature and hydrological factors.

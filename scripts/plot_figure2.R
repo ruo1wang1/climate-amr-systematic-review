@@ -8,18 +8,16 @@ dir.create(dest, recursive = TRUE, showWarnings = FALSE)
 read_rows <- function(name) read.csv(file.path(root, "data", paste0("figure2_", name, ".csv")),
                                      check.names = FALSE, stringsAsFactors = FALSE, na.strings = "")
 pa_rows <- read_rows("pa_rows"); pb_rows <- read_rows("pb_rows"); pc_rows <- read_rows("pc_rows")
-footF2 <- paste(readLines(file.path(root, "data", "figure2_note.txt"), warn = FALSE), collapse = "\n")
 MORANDI <- list(grey = "#B5B5B5", text = "#2C2C2C", text_sub = "#5A5A5A", line = "#CCCCCC")
 ROW_IN <- 0.30; HEAD_IN <- 0.62; AXIS_IN <- 0.70; TITLE_IN <- 0.35
-foot_lines <- function(foot) if (is.null(foot)) 0 else length(strsplit(foot, "\n")[[1]])
-fig_height <- function(rows, foot = NULL, title = NULL)
-  HEAD_IN + nrow(rows) * ROW_IN + AXIS_IN + 0.20 * foot_lines(foot) + 0.15 + (if (is.null(title)) 0 else TITLE_IN)
+fig_height <- function(rows, title = NULL)
+  HEAD_IN + nrow(rows) * ROW_IN + AXIS_IN + 0.15 + (if (is.null(title)) 0 else TITLE_IN)
 
 FONT <- "Times"
 EFFECT_LAB <- "RR"
 draw_tf <- function(rows, cols, title = NULL, xlim = c(0.95, 1.15), ticks = c(0.95, 1, 1.05, 1.10, 1.15),
                     xlab = paste0(EFFECT_LAB, " per 1\u00b0C increase in ambient temperature"), forest = c(0.50, 0.68),
-                    label_x = 0.03, foot = NULL, fs = 9, low_lab = "Reduced resistance", high_lab = "Increased resistance",
+                    label_x = 0.03, fs = 9, low_lab = "Reduced resistance", high_lab = "Increased resistance",
                     scale = "log", newpage = TRUE) {
   if (newpage) grid.newpage()
   H <- convertHeight(unit(1, "npc"), "inches", valueOnly = TRUE); inch <- function(v) v / H   # inches -> npc (vertical)
@@ -105,8 +103,6 @@ draw_tf <- function(rows, cols, title = NULL, xlim = c(0.95, 1.15), ticks = c(0.
              gp = gpar(col = MORANDI$text_sub, fill = MORANDI$text_sub, lwd = 0.8))
   grid.text(low_lab, lx(null_v) - 0.05, ya, just = "right", gp = gpar(fontsize = fs - 1, col = MORANDI$text_sub))
   grid.text(high_lab, lx(null_v) + 0.05, ya, just = "left", gp = gpar(fontsize = fs - 1, col = MORANDI$text_sub))
-  if (!is.null(foot)) grid.text(foot, 0.02, inch(0.10), just = c("left", "bottom"),
-                                gp = gpar(fontsize = fs - 1.5, col = MORANDI$text_sub, lineheight = 1.1))
   popViewport()
 }
 
@@ -118,7 +114,7 @@ lowl <- "Lower resistance"; highl <- "Higher resistance"
 xlabR <- "RR per 1°C increase in ambient temperature"
 xlabB <- "β per 1°C increase in ambient temperature (percentage points)"
 hA <- fig_height(pa_rows, title = "A"); hB <- fig_height(pb_rows, title = "B")
-hC <- fig_height(pc_rows, footF2, title = "C"); W <- 12.5
+hC <- fig_height(pc_rows, title = "C") + 0.50; W <- 12.5
 draw_main <- function() {
   grid.newpage()
   pushViewport(viewport(y = 1, height = unit(hA, "inches"), just = "top"))
@@ -129,7 +125,7 @@ draw_main <- function() {
           ticks = c(-3, -2, -1, 0, 1, 2, 3), forest = FOREST, xlab = xlabB, low_lab = lowl, high_lab = highl, newpage = FALSE); popViewport()
   pushViewport(viewport(y = 0, height = unit(hC, "inches"), just = "bottom"))
   draw_tf(pc_rows, colsF("Subgroup"), title = "C", xlim = c(0.85, 1.30), ticks = c(0.85, 0.90, 1, 1.10, 1.20, 1.30),
-          forest = FOREST, xlab = xlabR, low_lab = lowl, high_lab = highl, foot = footF2, newpage = FALSE); popViewport()
+          forest = FOREST, xlab = xlabR, low_lab = lowl, high_lab = highl, newpage = FALSE); popViewport()
 }
 
 if (capabilities("cairo")) {
