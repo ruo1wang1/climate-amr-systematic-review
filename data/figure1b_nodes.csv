@@ -5,9 +5,9 @@ Ecological study,Ecological study,32
 Modeling / mixed,Modeling study,16
 Laboratory experiment,Laboratory experiment,33
 Cohort / patient-level,Cohort study,10
-Temperature,Ambient temperature,180
+Temperature,Temperature,180
 Precipitation,Precipitation,109
-Humidity,Relative humidity,32
+Humidity,Humidity,32
 Extreme Events,Extreme weather events,21
 Interaction/Composite,Interaction/Composite exposure,10
 Seasonality,Seasonality,179
