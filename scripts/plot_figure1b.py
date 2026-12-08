@@ -26,6 +26,12 @@ links = read_csv('figure1b_links.csv')
 if len(nodes) != 19 or any(int(row['studies']) < 0 for row in nodes):
     raise ValueError('Unexpected node table')
 groups = [nodes[:6], nodes[6:12], nodes[12:]]
+palette = [
+    '#91CC75', '#5470C6', '#FAC858', '#73C0DE', '#EE6666', '#9A60B4',
+    '#F28E2B', '#4CAF50', '#00BCD4', '#EE6666', '#E53935', '#5B8DBE',
+    '#E57373', '#1E88E5', '#5C6BC0', '#8D6E63', '#F2C94C', '#AB47BC', '#90CAF9',
+]
+colors = dict(zip((node['name'] for node in nodes), palette))
 index = {row['name']: (i, j) for i, col in enumerate(groups) for j, row in enumerate(col)}
 flow_in, flow_out = defaultdict(int), defaultdict(int)
 for link in links:
@@ -58,7 +64,6 @@ ax.text(.025, .955, 'Study design', fontsize=15, weight='bold')
 ax.text(.425, .955, 'Climate factor', fontsize=15, weight='bold')
 ax.text(.825, .955, 'Sample source', fontsize=15, weight='bold')
 
-by_name = {n['name']: n for n in nodes}
 cursor_out = {n['name']: pos[n['name']][1] for n in nodes}
 cursor_in = cursor_out.copy()
 for link in sorted(links, key=lambda l: (index[l['source']], index[l['target']])):
@@ -74,13 +79,13 @@ for link in sorted(links, key=lambda l: (index[l['source']], index[l['target']])
     codes = [MplPath.MOVETO, MplPath.CURVE4, MplPath.CURVE4, MplPath.CURVE4,
              MplPath.LINETO, MplPath.CURVE4, MplPath.CURVE4, MplPath.CURVE4,
              MplPath.CLOSEPOLY]
-    ax.add_patch(PathPatch(MplPath(vertices, codes), facecolor=to_rgba(by_name[src]['color'], .26),
+    ax.add_patch(PathPatch(MplPath(vertices, codes), facecolor=to_rgba(colors[src], .26),
                            edgecolor='none', zorder=1))
 
 for col in groups:
     for n in col:
         x, y, h = pos[n['name']]
-        ax.add_patch(Rectangle((x, y), width, h, facecolor=n['color'], edgecolor='white',
+        ax.add_patch(Rectangle((x, y), width, h, facecolor=colors[n['name']], edgecolor='white',
                                linewidth=.5, zorder=3))
         ax.text(x + width + .004, y + h / 2,
                 f"{n['display']}  n={n['studies']} ({int(n['studies']) / 260:.1%})",
